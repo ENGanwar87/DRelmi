@@ -1,0 +1,269 @@
+<!doctype html>
+<html lang="so" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DR ELMI — Health & Wellness</title>
+
+  <!-- ✅ SEO -->
+  <meta name="description" content="DR. ELMI — Dhaqtarka kilyaha iyo kaadi mareenka. Talo caafimaad, baaritaan & adeegyo caafimaad oo ku saabsan nephrology iyo urology.">
+  <meta name="keywords" content="Dr Elmi, Dhaqtarka kilyaha, Caafimaad, Urology, Nephrology, Kidney, Health Somalia">
+  <meta name="author" content="Dr. Elmi">
+
+  <!-- ✅ Open Graph (Facebook, WhatsApp, LinkedIn) -->
+  <meta property="og:title" content="DR. ELMI — Dhaqtarka kilyaha & Caafimaadka">
+  <meta property="og:description" content="Talo caafimaad iyo adeegyo caafimaad oo ku saabsan nephrology & urology.">
+  <meta property="og:image" content="https://yourdomain.com/1.jpg">
+  <meta property="og:url" content="https://yourdomain.com">
+  <meta property="og:type" content="website">
+
+  <!-- ✅ Twitter Cards -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="DR. ELMI — Dhaqtarka kilyaha & Caafimaadka">
+  <meta name="twitter:description" content="Talo caafimaad iyo adeegyo caafimaad oo ku saabsan nephrology & urology.">
+  <meta name="twitter:image" content="https://yourdomain.com/1.jpg">
+
+  <!-- ✅ Favicon -->
+  <link rel="icon" type="image/png" href="favicon.png">
+  <link rel="apple-touch-icon" href="favicon.png">
+
+  <style>
+    *{box-sizing:border-box;margin:0;padding:0}
+    body{
+      font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, Arial;
+      background: linear-gradient(160deg,#f5f5f5,#e1f0ff);
+      color:#111;
+      position:relative;
+      overflow-x:hidden;
+    }
+    .container{max-width:960px;margin:0 auto;padding:20px}
+
+    /* HEADER */
+    header{
+      text-align:center;
+      padding:40px 20px;
+      background: rgba(255,255,255,0.85);
+      border-radius:20px;
+      box-shadow: 0 8px 24px rgba(0,0,0,0.08);
+      margin-bottom:30px;
+      position:relative;
+    }
+    .avatar{
+      width:120px;height:120px;border-radius:50%;
+      overflow:hidden;margin:0 auto 16px;
+      border:6px solid #fff;
+      box-shadow:0 6px 20px rgba(0,0,0,0.1);
+    }
+    .avatar img{width:100%;height:100%;object-fit:cover}
+    h1{font-size:28px;margin-bottom:8px;font-weight:700}
+    .subtitle{color:#555;font-size:16px;font-weight:600}
+    .tagline{margin-top:10px;color:#333;font-size:14px}
+
+    /* SOCIAL ICONS */
+    .social-row {
+      display: flex;
+      justify-content: center;
+      gap: 18px;
+      margin-top: 20px;
+      flex-wrap: wrap;
+    }
+    .social-link {
+      width: 64px;
+      height: 64px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 50%;
+      color: #fff;
+      text-decoration: none;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      position: relative;
+      overflow: hidden;
+    }
+    .social-link svg {
+      width: 28px;
+      height: 28px;
+      fill: #fff;
+    }
+    .social-link:hover {
+      transform: translateY(-6px) scale(1.05);
+      box-shadow: 0 8px 20px rgba(0,0,0,0.25);
+    }
+    /* Tooltip */
+    .social-link::before {
+      content: attr(aria-label);
+      position: absolute;
+      bottom: -28px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: rgba(0,0,0,0.8);
+      color: #fff;
+      font-size: 12px;
+      padding: 4px 8px;
+      border-radius: 6px;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.2s ease, bottom 0.2s ease;
+      white-space: nowrap;
+    }
+    .social-link:hover::before {
+      opacity: 1;
+      bottom: -38px;
+    }
+
+    /* COLORS */
+    .social-link[aria-label="Facebook"] { background:#1877f2; }
+    .social-link[aria-label="YouTube"] { background:#ff0000; }
+    .social-link[aria-label="WhatsApp"] { background:#25d366; }
+    .social-link[aria-label="Instagram"] { background:linear-gradient(45deg,#feda75,#d62976,#962fbf,#4f5bd5); }
+    .social-link[aria-label="TikTok"] { background:#000000; }
+
+    /* GALLERY */
+    h2.section-title{margin:28px 0 12px;font-size:20px;text-align:center}
+    .gallery{
+      display:grid;
+      grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+      gap:14px;
+    }
+    .card{
+      background:#fff;
+      border-radius:14px;padding:10px;
+      box-shadow: 0 10px 30px rgba(10,20,10,0.05);
+      cursor:pointer; overflow:hidden; position:relative;
+      transition:transform .2s;
+    }
+    .card:hover{transform:translateY(-6px)}
+    .card img{width:100%;height:160px;object-fit:cover;border-radius:8px;display:block}
+    .card .meta{padding:8px 4px;font-weight:600;color:#555;font-size:14px}
+    .play{
+      position:absolute;right:12px;bottom:12px;background:rgba(0,0,0,0.5);
+      color:#fff;padding:8px;border-radius:50%;width:44px;height:44px;
+      display:flex;align-items:center;justify-content:center;
+      box-shadow: 0 6px 18px rgba(0,0,0,0.2);
+    }
+
+    /* MODAL */
+    .modal{
+      position:fixed;inset:0;background:rgba(0,0,0,0.6);
+      display:flex;align-items:center;justify-content:center;
+      z-index:1200;padding:20px;opacity:0;pointer-events:none;transition:opacity .18s ease;
+    }
+    .modal.open{opacity:1;pointer-events:auto}
+    .modal .box{
+      width:100%;max-width:1000px;background:#fff;border-radius:12px;overflow:hidden;
+      box-shadow:0 20px 60px rgba(0,0,0,0.35);
+    }
+    .modal .box .media{width:100%;max-height:90vh;background:#000;display:flex;align-items:center;justify-content:center}
+    .modal .close{
+      position:absolute;right:16px;top:16px;background:rgba(255,255,255,0.95);border-radius:8px;padding:8px;font-weight:700;cursor:pointer;
+    }
+    footer{margin:30px 0 10px;text-align:center;font-size:13px;color:#555}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <!-- HEADER -->
+    <header role="banner">
+      <div class="avatar">
+        <img src="1.jpg" alt="Dr. Elmi">
+      </div>
+      <h1> DR. ELMI</h1>
+      <h2> Urologist & Andrologist</h2>
+      <p class="subtitle">Dhaqtarka qaliimada kilyaha, kaadi mareenka iyo dhalma la aanta ragga</p>
+      <p class="tagline">Talo caafimaad iyo adeegyo daryeel caafimaad oo ku saabsan  Urologist & Andrologist.</p>
+
+      <!-- SOCIAL LINKS -->
+      <nav class="social-row" aria-label="Social links">
+        <a class="social-link" href="https://www.facebook.com/share/19t19zrfnf/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+          <svg viewBox="0 0 24 24"><path d="M22 12.07C22 6.49 17.52 2 11.94 2S2 6.49 2 12.07c0 4.99 3.66 9.14 8.44 9.93v-7.03H8.03V12.07h2.41V9.88c0-2.38 1.42-3.69 3.59-3.69 1.04 0 2.13.18 2.13.18v2.34h-1.2c-1.18 0-1.55.74-1.55 1.5v1.82h2.64l-.42 2.93h-2.22v7.03C18.34 21.21 22 17.06 22 12.07z"/></svg>
+        </a>
+        <a class="social-link" href="https://youtube.com/@DrElmi" target="_blank" rel="noopener noreferrer" aria-label="YouTube">
+          <svg viewBox="0 0 24 24"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.12C19.98 3.5 12 3.5 12 3.5s-7.98 0-9.4.58A3 3 0 0 0 .5 6.2 31.3 31.3 0 0 0 0 12a31.3 31.3 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.12C4.02 20.5 12 20.5 12 20.5s7.98 0 9.4-.58a3 3 0 0 0 2.1-2.12A31.3 31.3 0 0 0 24 12a31.3 31.3 0 0 0-.5-5.8zM9.8 15.6V8.4l6 3.6-6 3.6z"/></svg>
+        </a>
+        <a class="social-link" href="https://wa.me/252615587257" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
+          <svg viewBox="0 0 24 24"><path d="M20.52 3.48A11.93 11.93 0 0 0 12 0C5.37 0 .02 5.36 .02 12c0 2.12.55 4.09 1.6 5.87L0 24l6.4-1.6A11.94 11.94 0 0 0 12 24c6.63 0 12-5.36 12-12 0-1.94-.44-3.78-1.48-5.52zM12 21.5c-1.64 0-3.2-.44-4.55-1.28l-.33-.2L5 20l.99-2.12-.22-.35A8.03 8.03 0 0 1 3.5 12 8.5 8.5 0 0 1 12 3.5c2.28 0 4.43.89 6.03 2.5A8.49 8.49 0 0 1 20.5 12 8.5 8.5 0 0 1 12 21.5z"/></svg>
+        </a>
+        <a class="social-link" href="https://instagram.com/drelmihussein" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+          <svg viewBox="0 0 24 24"><path d="M7 2C4.24 2 2 4.24 2 7v10c0 2.76 2.24 5 5 5h10c2.76 0 5-2.24 5-5V7c0-2.76-2.24-5-5-5H7zm0 2h10c1.66 0 3 1.34 3 3v10c0 1.66-1.34 3-3 3H7c-1.66 0-3-1.34-3-3V7c0-1.66 1.34-3 3-3zm5 2.5a5.5 5.5 0 100 11 5.5 5.5 0 000-11zm0 2a3.5 3.5 0 110 7 3.5 3.5 0 010-7zm4.75-.9a1.05 1.05 0 11-2.1 0 1.05 1.05 0 012.1 0z"/></svg>
+        </a>
+        <a class="social-link" href="http://www.tiktok.com/@drelmi.ruush" target="_blank" rel="noopener noreferrer" aria-label="TikTok">
+          <svg viewBox="0 0 24 24"><path d="M12.7 2h3.3c.2 1.4.8 2.7 1.8 3.7 1 1 2.3 1.6 3.7 1.8v3.3c-1.6-.1-3.1-.6-4.5-1.5v7.5c0 4-3.2 7.2-7.2 7.2S2.6 20.8 2.6 16.8c0-3.5 2.5-6.5 5.9-7.1v3.5c-1.4.5-2.3 1.8-2.3 3.3 0 2 1.6 3.6 3.6 3.6s3.6-1.6 3.6-3.6V2z"/></svg>
+        </a>
+      </nav>
+    </header>
+
+    <!-- GALLERY -->
+    <h2 class="section-title">Qaybta Sawirada & Muuqaallada — Dhaqtarka Kilyaha</h2>
+    <p style="color:#555;text-align:center;margin-bottom:20px">Hoos ka daawo sawirro tusaale iyo fiidiyowyo kusaabsan shaqada Dr. Elmi.</p>
+
+    <div class="gallery" id="gallery">
+      <div class="card" onclick="openImage('3.jpg','Sawir: Kilyaha iyo anatomy')">
+        <img src="3.jpg" alt="Kilyaha - anatomy">
+        <div class="meta"> — sawir sharaxan</div>
+      </div>
+      <div class="card" onclick="openImage('2.jpg','Sawir: Ultrasound kilyaha')">
+        <img src="2.jpg" alt="Ultrasound">
+        <div class="meta">Ultrasound — baaritaan kilyaha</div>
+      </div>
+      <div class="card" onclick="openVideo('https://www.youtube.com/embed/VIDEO_ID')">
+        <img src="4.jpg" alt="Video: Kidney health">
+        <div class="meta">Video: Sidee loo ilaaliyaa kilyaha?</div>
+        <div class="play">▶</div>
+      </div>
+      <div class="card" onclick="openVideo('https://www.youtube.com/embed/VIDEO_ID2')">
+        <img src="4.jpg" alt="Video: Urinary tract">
+        <div class="meta">Video: Caabuqa kaadi-mareenka (UTI)</div>
+        <div class="play">▶</div>
+      </div>
+    </div>
+
+    <footer>
+      © <strong>DR. ELMI</strong> — Urologist & Andrologist • Dhaqtarka kilyaha,kaadi mareenka iyo dhalma la aanta raga.
+    </footer>
+  </div>
+
+  <!-- MODAL -->
+  <div class="modal" id="modal" role="dialog" aria-hidden="true">
+    <div class="box" role="document">
+      <div style="position:relative;">
+        <div class="close" onclick="closeModal()">X</div>
+        <div class="media" id="modalMedia"></div>
+      </div>
+    </div>
+  </div>
+
+<script>
+  const modal=document.getElementById('modal');
+  const modalMedia=document.getElementById('modalMedia');
+  function openImage(src,title=''){
+    modalMedia.innerHTML='<img src="'+src+'" style="max-width:100%;max-height:90vh;object-fit:contain" alt="'+(title||'Image')+'">';
+    openModal();
+  }
+  function openVideo(embedUrl){
+    modalMedia.innerHTML='<iframe src="'+embedUrl+'?autoplay=1" width="100%" height="100%" frameborder="0" allow="autoplay; encrypted-media; fullscreen" allowfullscreen></iframe>';
+    openModal();
+  }
+  function openModal(){modal.classList
+  function openModal(){
+    modal.classList.add('open');
+    modal.setAttribute('aria-hidden','false');
+  }
+
+  function closeModal(){
+    modal.classList.remove('open');
+    modal.setAttribute('aria-hidden','true');
+    modalMedia.innerHTML='';
+  }
+
+  // Xidhitaanka modal marka la gujiyo meel bannaan
+  modal.addEventListener('click',(e)=>{
+    if(e.target === modal) closeModal();
+  });
+
+  // Xidhitaanka modal marka la riixo Escape
+  document.addEventListener('keydown',(e)=>{
+    if(e.key==='Escape') closeModal();
+  });
+</script>
+</body>
+</html>
